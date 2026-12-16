@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title id="pageTitle">Direct Dental Appointment Portal | Koramangala, Bengaluru</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Plus Jakarta Sans', sans-serif; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased selection:bg-teal-100 selection:text-teal-900">
+
+  <!-- Top Direct-Booking Notice Bar -->
+  <div class="bg-slate-950 text-slate-50 text-xs sm:text-sm py-2 px-4 text-center font-medium flex flex-wrap items-center justify-center gap-2">
+    <span>Direct Clinic Appointment Portal • <span class="text-amber-300 font-semibold">Zero Platform Commission</span> • Instant WhatsApp Slot Slip</span>
+    <select id="clinicSwitcher" onchange="switchClinic(this.value)"
+      class="bg-slate-800 text-amber-300 border border-slate-700 rounded-md px-2 py-0.5 text-xs font-semibold focus:outline-none cursor-pointer">
+    </select>
+  </div>
+
+  <!-- Sticky Navigation -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <div id="brandBadge" class="w-9 h-9 rounded-xl bg-teal-600 text-white flex items-center justify-center font-extrabold text-sm shadow-sm shrink-0">
+          DC
+        </div>
+        <div class="truncate">
+          <h1 id="navClinicName" class="font-bold text-slate-900 text-sm sm:text-base leading-tight truncate">Dental Clinic</h1>
+          <p id="navArea" class="text-[11px] text-slate-500 font-medium truncate">Koramangala, Bengaluru</p>
+        </div>
+      </div>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600 shrink-0">
+        <a href="#overview" class="hover:text-teal-700 transition">Clinic Overview</a>
+        <a href="#gallery" class="hover:text-teal-700 transition">Clinic Suite</a>
+        <a href="#treatments" class="hover:text-teal-700 transition">Treatments</a>
+        <a href="#location" class="hover:text-teal-700 transition">Location</a>
+      </nav>
+
+      <div class="flex items-center gap-2 shrink-0">
+        <a id="navCallBtn" href="tel:+919845192325" class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg border border-slate-300 text-slate-700 text-sm font-semibold hover:bg-slate-100 transition">
+          <span>Call Desk</span>
+        </a>
+        <a href="#book-appointment" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-teal-600 hover:bg-teal-700 text-white text-sm font-semibold shadow-sm transition">
+          <span>Book Visit</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero + Visual Showcase + Instant WhatsApp Booking Desk -->
+  <section id="overview" class="relative overflow-hidden bg-gradient-to-b from-teal-50/75 via-white to-slate-50 pt-8 pb-16 sm:pt-12 sm:pb-20">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-10 items-start">
+
+      <!-- Left Column -->
+      <div class="lg:col-span-7 space-y-6">
+        <div class="inline-flex flex-wrap items-center gap-2 bg-white border border-slate-200 rounded-full px-3.5 py-1.5 shadow-sm">
+          <span class="flex items-center text-amber-500 font-bold text-sm">★ Verified</span>
+          <span id="heroBadgeArea" class="text-xs sm:text-sm font-semibold text-slate-700">Koramangala, Bengaluru</span>
+          <span class="text-slate-300">•</span>
+          <span id="heroSpecialtyTag" class="text-xs font-medium text-teal-700">Direct Clinic Booking</span>
+        </div>
+
+        <h2 id="heroHeadline" class="text-3xl sm:text-5xl font-extrabold text-slate-900 tracking-tight leading-[1.15]">
+          Gentle, Precision Dental Care in <span class="text-teal-700">Koramangala</span>.
+        </h2>
+
+        <p id="heroSubtext" class="text-slate-600 text-base sm:text-lg leading-relaxed max-w-2xl">
+          Book your visit directly with our clinic desk—no middleman portals, instant WhatsApp confirmation, and transparent family dental care.
+        </p>
+
+        <!-- High-Engaging Hero Photo Banner -->
+        <div class="relative rounded-3xl overflow-hidden border border-slate-200 shadow-lg group">
+          <img
+            src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1200&q=80"
+            alt="Modern Hygienic Dental Clinic Suite"
+            class="w-full h-64 sm:h-80 object-cover object-center group-hover:scale-[1.02] transition duration-500"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-950/20 to-transparent"></div>
+          <div class="absolute bottom-4 left-4 right-4 sm:bottom-5 sm:left-6 sm:right-6 flex flex-wrap items-end justify-between gap-3 text-white">
+            <div>
+              <span id="bannerTag" class="inline-block text-[11px] font-bold uppercase tracking-wider bg-teal-600 text-white px-2.5 py-0.5 rounded-full mb-1.5">
+                100% Sterilized & Modern Operatory
+              </span>
+              <p class="font-bold text-base sm:text-lg leading-snug">Comfortable, Pain-Free Chairside Experience</p>
+            </div>
+            <div class="bg-white/95 backdrop-blur text-slate-900 px-3.5 py-2 rounded-xl shadow text-xs font-bold">
+              Direct Desk: <span id="bannerPhone" class="text-teal-700">09845192325</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Key Highlights Grid -->
+        <div class="grid grid-cols-3 gap-3 sm:gap-4">
+          <div class="bg-white p-3.5 sm:p-4 rounded-2xl border border-slate-200/80 shadow-sm">
+            <p class="text-lg sm:text-2xl font-extrabold text-teal-700">100%</p>
+            <p class="text-xs sm:text-sm text-slate-500 font-medium mt-0.5">Sterilized Care</p>
+          </div>
+          <div class="bg-white p-3.5 sm:p-4 rounded-2xl border border-slate-200/80 shadow-sm">
+            <p class="text-lg sm:text-2xl font-extrabold text-slate-900">1-Click</p>
+            <p class="text-xs sm:text-sm text-slate-500 font-medium mt-0.5">WhatsApp Slip</p>
+          </div>
+          <div class="bg-white p-3.5 sm:p-4 rounded-2xl border border-slate-200/80 shadow-sm">
+            <p class="text-lg sm:text-2xl font-extrabold text-emerald-600">0% Fee</p>
+            <p class="text-xs sm:text-sm text-slate-500 font-medium mt-0.5">Direct Booking</p>
+          </div>
+        </div>
+
+        <!-- Clinic Highlight Card -->
+        <div class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm flex items-center gap-4">
+          <img
+            src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=400&q=80"
+            alt="Specialist Consultation"
+            class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl object-cover border-2 border-teal-100 shrink-0"
+          />
+          <div>
+            <div class="flex flex-wrap items-center gap-2">
+              <h3 id="cardClinicTitle" class="font-bold text-slate-900 text-base sm:text-lg">Clinic Name</h3>
+              <span class="text-[11px] font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200 px-2 py-0.5 rounded-full">Direct Desk</span>
+            </div>
+            <p id="cardSpecialty" class="text-sm font-medium text-teal-700">Comprehensive Dental & Oral Care</p>
+            <p id="cardAddressShort" class="text-xs text-slate-500 mt-1">Koramangala, Bengaluru</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column: Instant WhatsApp Appointment Engine -->
+      <div id="book-appointment" class="lg:col-span-5 lg:sticky lg:top-20">
+        <div class="bg-white rounded-3xl border border-slate-200 shadow-xl shadow-slate-200/60 p-6 sm:p-7">
+          <div class="flex items-center justify-between border-b border-slate-100 pb-4 mb-5">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-teal-700">Direct Appointment Desk</span>
+              <h3 class="text-xl font-extrabold text-slate-900 mt-0.5">Book Instant Slot</h3>
+            </div>
+            <span class="bg-emerald-50 text-emerald-700 text-xs font-bold px-2.5 py-1 rounded-lg border border-emerald-200">
+              Pay at Clinic
+            </span>
+          </div>
+
+          <form id="bookingForm" class="space-y-4">
+            <div>
+              <label class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1">Patient Full Name *</label>
+              <input type="text" id="patientName" required placeholder="e.g., Arjun Nair"
+                class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-teal-500 focus:border-teal-500" />
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+              <div>
+                <label class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1">Mobile Number *</label>
+                <input type="tel" id="patientPhone" required placeholder="10-digit number"
+                  class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-teal-500 focus:border-teal-500" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1">Preferred Date *</label>
+                <input type="date" id="visitDate" required
+                  class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-teal-500 focus:border-teal-500" />
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1">Treatment / Dental Need</label>
+              <select id="treatmentType"
+                class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-teal-500 focus:border-teal-500">
+                <option value="General Dental Checkup & Consultation">General Dental Checkup & Consultation</option>
+                <option value="Toothache / Painless Root Canal (RCT)">Toothache / Painless Root Canal (RCT)</option>
+                <option value="Braces & Clear Aligners">Braces & Clear Aligners</option>
+                <option value="Dental Implants, Crowns & Veneers">Dental Implants, Crowns & Veneers</option>
+                <option value="Teeth Cleaning, Scaling & Whitening">Teeth Cleaning, Scaling & Whitening</option>
+                <option value="Pediatric (Kids) Dental Care">Pediatric (Kids) Dental Care</option>
+                <option value="Wisdom Tooth / Painless Extraction">Wisdom Tooth / Painless Extraction</option>
+              </select>
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1">Preferred Session</label>
+              <div class="grid grid-cols-2 gap-2.5">
+                <label class="cursor-pointer">
+                  <input type="radio" name="timeSlot" value="Morning / Afternoon (10:00 AM – 3:00 PM)" checked class="peer sr-only" />
+                  <div class="text-center py-2.5 px-2 rounded-xl border border-slate-300 text-xs font-semibold text-slate-700 peer-checked:bg-teal-50 peer-checked:border-teal-600 peer-checked:text-teal-800 transition">
+                    Day Slot<br><span class="text-[11px] font-normal">10:00 AM – 3:00 PM</span>
+                  </div>
+                </label>
+                <label class="cursor-pointer">
+                  <input type="radio" name="timeSlot" value="Evening Slot (4:30 PM – 8:30 PM)" class="peer sr-only" />
+                  <div class="text-center py-2.5 px-2 rounded-xl border border-slate-300 text-xs font-semibold text-slate-700 peer-checked:bg-teal-50 peer-checked:border-teal-600 peer-checked:text-teal-800 transition">
+                    Evening Slot<br><span class="text-[11px] font-normal">4:30 PM – 8:30 PM</span>
+                  </div>
+                </label>
+              </div>
+            </div>
+
+            <button type="submit"
+              class="w-full py-3.5 px-5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm sm:text-base shadow-lg shadow-emerald-600/20 flex items-center justify-center gap-2 transition cursor-pointer">
+              <span>Send Appointment Slip on WhatsApp</span>
+              <span>→</span>
+            </button>
+          </form>
+
+          <p class="text-[11px] text-slate-500 text-center mt-3.5 leading-relaxed">
+            Sends an instant booking slip directly to Clinic WhatsApp (<strong id="formPhoneLabel" class="text-slate-700">+91 98451 92325</strong>). Zero platform cut.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Visual Clinic Showcase -->
+  <section id="gallery" class="py-14 bg-slate-900 text-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-4">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-teal-400">Clinic Standards</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold mt-1">Modern Equipment & Patient Comfort</h2>
+        </div>
+        <p class="text-xs sm:text-sm text-slate-400 max-w-md">
+          Equipped with strict sterilization protocols and modern dental diagnostics for safe family care.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-5">
+        <div class="group rounded-2xl overflow-hidden border border-slate-800 bg-slate-800">
+          <img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=800&q=80" alt="Sterilized Dental Suite" class="w-full h-56 object-cover group-hover:scale-105 transition duration-500" />
+          <div class="p-4">
+            <h3 class="font-bold text-base text-white">Clinical Hygiene</h3>
+            <p class="text-xs text-slate-300 mt-1">Strict sterilization and clean operatory setup for every patient visit.</p>
+          </div>
+        </div>
+
+        <div class="group rounded-2xl overflow-hidden border border-slate-800 bg-slate-800">
+          <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=800&q=80" alt="Advanced Dental Tools" class="w-full h-56 object-cover group-hover:scale-105 transition duration-500" />
+          <div class="p-4">
+            <h3 class="font-bold text-base text-white">Precision Diagnostics</h3>
+            <p class="text-xs text-slate-300 mt-1">Modern dental tools for accurate, minimally invasive treatments.</p>
+          </div>
+        </div>
+
+        <div class="group rounded-2xl overflow-hidden border border-slate-800 bg-slate-800">
+          <img src="https://images.unsplash.com/photo-1598256989800-fe5f95da9787?auto=format&fit=crop&w=800&q=80" alt="Confident Smile" class="w-full h-56 object-cover group-hover:scale-105 transition duration-500" />
+          <div class="p-4">
+            <h3 class="font-bold text-base text-white">Transparent Care</h3>
+            <p class="text-xs text-slate-300 mt-1">Clear treatment plans and honest advice without rushed appointments.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Treatments Section -->
+  <section id="treatments" class="py-16 bg-white border-t border-slate-200/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="max-w-2xl mb-10">
+        <span class="text-xs font-bold uppercase tracking-wider text-teal-700">Dental Services</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Complete Dental Treatments</h2>
+        <p class="text-slate-600 text-sm sm:text-base mt-2">Tap any service below to pre-select it in the WhatsApp booking desk.</p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="rounded-2xl border border-slate-200 hover:border-teal-500/60 hover:shadow-lg transition bg-slate-50/40 overflow-hidden flex flex-col">
+          <img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=700&q=80" alt="Root Canal Care" class="w-full h-40 object-cover" />
+          <div class="p-5 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-bold text-slate-900 text-lg">Painless Root Canal (RCT)</h3>
+              <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">Gentle endodontic therapy to relieve pain and save natural teeth.</p>
+            </div>
+            <button onclick="selectTreatment('Toothache / Painless Root Canal (RCT)')" class="mt-4 text-xs font-bold text-teal-700 hover:underline text-left cursor-pointer">Book RCT Slot →</button>
+          </div>
+        </div>
+
+        <div class="rounded-2xl border border-slate-200 hover:border-teal-500/60 hover:shadow-lg transition bg-slate-50/40 overflow-hidden flex flex-col">
+          <img src="https://images.unsplash.com/photo-1593022356769-11f762e25ed9?auto=format&fit=crop&w=700&q=80" alt="Implants and Crowns" class="w-full h-40 object-cover" />
+          <div class="p-5 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-bold text-slate-900 text-lg">Implants, Crowns & Aligners</h3>
+              <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">Durable ceramic crowns, clear aligners, and permanent dental implants.</p>
+            </div>
+            <button onclick="selectTreatment('Dental Implants, Crowns & Veneers')" class="mt-4 text-xs font-bold text-teal-700 hover:underline text-left cursor-pointer">Enquire Now →</button>
+          </div>
+        </div>
+
+        <div class="rounded-2xl border border-slate-200 hover:border-teal-500/60 hover:shadow-lg transition bg-slate-50/40 overflow-hidden flex flex-col">
+          <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=700&q=80" alt="Scaling and Whitening" class="w-full h-40 object-cover" />
+          <div class="p-5 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-bold text-slate-900 text-lg">Scaling, Whitening & Family Care</h3>
+              <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">Routine preventive checkups, plaque cleaning, and smile brightening.</p>
+            </div>
+            <button onclick="selectTreatment('Teeth Cleaning, Scaling & Whitening')" class="mt-4 text-xs font-bold text-teal-700 hover:underline text-left cursor-pointer">Schedule Visit →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Location Section -->
+  <section id="location" class="py-16 bg-slate-50 border-t border-slate-200/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-8 items-center">
+      <div class="lg:col-span-5 space-y-4">
+        <span class="text-xs font-bold uppercase tracking-wider text-teal-700">Visit Clinic</span>
+        <h2 id="locHeading" class="text-2xl sm:text-3xl font-extrabold text-slate-900">Koramangala, Bengaluru</h2>
+        <p class="text-sm text-slate-700 leading-relaxed">
+          <strong class="text-slate-900 block">Clinic Address:</strong> <span id="fullAddressText">Koramangala, Bengaluru</span>
+        </p>
+        <p class="text-sm text-slate-700">
+          <strong class="text-slate-900 block">Direct Phone / WhatsApp:</strong> <a id="locPhoneLink" href="tel:+919845192325" class="text-teal-700 font-bold hover:underline">+91 98451 92325</a>
+        </p>
+        <div class="pt-2 flex flex-wrap gap-3">
+          <a id="gmapsExternalBtn" href="#" target="_blank" rel="noopener"
+            class="px-4 py-2.5 rounded-xl bg-slate-900 text-white text-xs sm:text-sm font-semibold hover:bg-slate-800 transition">
+            Open in Google Maps ↗
+          </a>
+          <a id="locCallBtn" href="tel:+919845192325"
+            class="px-4 py-2.5 rounded-xl border border-slate-300 text-slate-800 text-xs sm:text-sm font-semibold hover:bg-slate-50 transition">
+            Call Clinic
+          </a>
+        </div>
+      </div>
+
+      <div class="lg:col-span-7">
+        <div class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm h-72 sm:h-80 bg-slate-100">
+          <iframe
+            id="gmapsIframe"
+            title="Clinic Location Map"
+            width="100%"
+            height="100%"
+            style="border:0"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-slate-950 text-slate-400 py-8 text-xs sm:text-sm">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p id="footerClinicName" class="text-slate-300 font-semibold">Dental Clinic • Bengaluru</p>
+      <p>Direct Patient Appointment Portal • Zero Third-Party Commission</p>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Bottom Action Bar -->
+  <div class="fixed bottom-0 inset-x-0 z-40 sm:hidden bg-white border-t border-slate-200 p-2.5 grid grid-cols-2 gap-2.5 shadow-lg">
+    <a id="mobileCallBtn" href="tel:+919845192325" class="py-2.5 rounded-xl border border-slate-300 text-slate-800 font-bold text-xs text-center">
+      Call Desk
+    </a>
+    <a href="#book-appointment" class="py-2.5 rounded-xl bg-teal-600 text-white font-bold text-xs text-center">
+      Book WhatsApp Slot
+    </a>
+  </div>
+
+  <!-- Live WhatsApp Slip Modal -->
+  <div id="slipModal" class="fixed inset-0 z-50 hidden bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-md w-full p-6 shadow-2xl border border-slate-200 space-y-4">
+      <div class="flex items-center justify-between">
+        <span class="text-xs font-bold uppercase tracking-wider text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-full">Live WhatsApp Slip Preview</span>
+        <button onclick="closeModal()" class="text-slate-400 hover:text-slate-700 text-lg font-bold px-2">✕</button>
+      </div>
+
+      <p class="text-xs text-slate-600">
+        When submitted, this structured appointment slip goes straight to <strong id="modalClinicTarget">Clinic WhatsApp</strong>:
+      </p>
+
+      <pre id="slipPreviewText" class="bg-emerald-50/70 border border-emerald-200 rounded-2xl p-4 text-xs text-slate-800 whitespace-pre-wrap font-sans leading-relaxed"></pre>
+
+      <div class="flex flex-col sm:flex-row gap-2.5 pt-1">
+        <a id="openWhatsappBtn" href="#" target="_blank" rel="noopener"
+          class="flex-1 py-3 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs sm:text-sm text-center transition">
+          Open in WhatsApp Now ↗
+        </a>
+        <button onclick="closeModal()"
+          class="py-3 px-4 rounded-xl border border-slate-300 text-slate-700 font-semibold text-xs sm:text-sm hover:bg-slate-50 transition">
+          Close Preview
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const CLINICS = [
+      { id: 1, name: "Smile Dental Clinic", phone: "09845192325", area: "1st Block Koramangala", specialty: "Comprehensive Family & General Dentistry", address: "31, 1st Main Rd, 1st Block, Jakkasandra, 1st Block Koramangala, Koramangala, Bengaluru, Karnataka 560034" },
+      { id: 2, name: "Dr. Sapna Dental Care", phone: "09901763361", area: "Ejipura, Koramangala", specialty: "Gentle Family, Restorative & Preventive Dentistry", address: "4, Ejipura Main Road, Opposite Government High School, Diagonally Opposite to Sri Rama Temple, Ejipura, Koramangala, Bengaluru, Karnataka 560047" },
+      { id: 3, name: "My Dentist", phone: "09916615490", area: "4th Block Koramangala", specialty: "Modern Dental Care, Root Canals & Smile Makeovers", address: "#3, Municipal No. 638, 12th Main, 80 Feet Road, 4th Block Koramangala Extension, near Maharaja Hotel, Bengaluru, Karnataka 560095" },
+      { id: 4, name: "Blooms Dental Care Koramangala", phone: "08123982595", area: "1st Block Koramangala", specialty: "Braces, Clear Aligners, Implants & Root Canal Treatments", address: "No. 1010, First Floor, 7th A Main Road, S.T Bed, near Wipro Park, above Apollo Pharmacy, 1st Block Koramangala, Bengaluru, Karnataka 560034" },
+      { id: 5, name: "Dr Sudheer's Cosmodent Dental Hub", phone: "09845002862", area: "1st Block Koramangala", specialty: "Orthodontic, Clear Aligner & Dental Implant Center", address: "1st Main, #1007, 1st Floor, 1st Cross, Mahatyagi Laksmidevi Rd, 1st Block Koramangala, Koramangala, Bengaluru, Karnataka 560034" },
+      { id: 6, name: "Gia Dental Care", phone: "09380928080", area: "Koramangala 8th Block", specialty: "Precision Dental Treatments & Preventive Oral Care", address: "Ground Floor, 347, 1st C Main Rd, near Lavish Pharmacy, Koramangala 8th Block, Koramangala, Bengaluru, Karnataka 560095" },
+      { id: 7, name: "Sparkling Smiles Dental Clinic", phone: "07899561720", area: "1st Block Koramangala", specialty: "Teeth Whitening, Cosmetic & Family Dentistry", address: "20, 1st Main Rd, opp. Nayara Petrol Pump, 1st Block Koramangala, Koramangala, Bengaluru, Karnataka 560034" },
+      { id: 8, name: "Vardhana's Dental Clinic", phone: "09916278993", area: "5th Block Koramangala", specialty: "KHB Colony Family, Restorative & Painless Dental Care", address: "Ground Floor, Day Lane, 137, 1st A Cross Rd, next to JNC Cafe Coffee before Hatti Kappi, KHB Colony, 5th Block, Koramangala, Bengaluru, Karnataka 560095" },
+      { id: 9, name: "Expressions Multi Speciality Dental Clinic", phone: "06364000643", area: "5th Block Koramangala", specialty: "Led by Dr. Rajeev Kumar G • Multi-Speciality Dental Care", address: "1st Floor, 474, KHB Colony, 5th Block, Koramangala, Bengaluru, Karnataka 560095" },
+      { id: 10, name: "Devi Dental Clinic", phone: "09845291142", area: "NGV, Koramangala", specialty: "Trusted Family & General Dental Treatments", address: "36/A, Sri Rama Temple Rd, National Games Village Complex, Gowda Muniswamy Garden, Koramangala, Bengaluru, Karnataka 560047" },
+      { id: 11, name: "Dr Prasad Koramangala Dental Clinic", phone: "09845101056", area: "5th Block Koramangala", specialty: "Diagnostic, Restorative & Family Dentistry", address: "150, 5th Cross Rd, opp. Dhanalaxmi Bank, next to Juice Junction, KHB Colony, 5th Block, Koramangala, Bengaluru, Karnataka 560095" },
+      { id: 12, name: "Dr. Chahal Aesthetic Clinic", phone: "06366646777", area: "Koramangala 8th Block", specialty: "Aesthetic Dentistry, Smile Design & Clinical Care", address: "#47, Lakshmi Venkateshwara Road, Nanjappa Reddy Layout, opposite Regional Passport Office, Koramangala 8th Block, Bengaluru, Karnataka 560095" },
+      { id: 13, name: "Tooth Care Dental Clinic", phone: "09880372846", area: "Teacher's Colony, Koramangala / HSR", specialty: "Painless Root Canals, Scaling & Family Dental Care", address: "No. 444, 3rd Main Road, 6th Ave, Beside Udupi Grand Hotel, Teacher's Colony, Koramangala / HSR Layout, Bengaluru, Karnataka 560034" },
+      { id: 14, name: "Handent Dental Clinic — Dr. Vidya Kishore", phone: "09980048828", area: "5th Block Koramangala", specialty: "Led by Dr. Vidya Kishore • Precision & Gentle Dental Care", address: "Ground Floor, 319/A, 17th D Main Rd, near Apollo Cradle, opp. Dhanalakshmi Bank, KHB Colony, 5th Block, Koramangala, Bengaluru, Karnataka 560095" },
+      { id: 15, name: "JAWS Dental Clinic & Implant Centre", phone: "09845198582", area: "2nd Block Koramangala", specialty: "Dental Implants, Oral Surgery & Full-Mouth Rehabilitation", address: "70, 3rd Cross Rd, Sidharata Colony, Santhosapuram, 2nd Block, Koramangala, Bengaluru, Karnataka 560068" },
+      { id: 16, name: "Dr. Saranya K — Pediatric Dentist", phone: "08197279031", area: "4th Block Koramangala", specialty: "Kid-Friendly Pediatric Dentistry & Preventive Care", address: "ProTeeth Dental, 224, 5th Cross Rd, 4th Block, Koramangala, Bengaluru, Karnataka 560034" },
+      { id: 17, name: "Anand Dental Clinic", phone: "09945168691", area: "1st Block Koramangala / HSR 5th Sector", specialty: "Complete Family Dental Checkups & Restorations", address: "Shop No. #212, Venkatapura Main Rd, 1st Block Koramangala, HSR Layout 5th Sector, Bengaluru, Karnataka 560034" },
+      { id: 18, name: "Pinnacle Family Dental and Implant Clinic", phone: "09900959636", area: "S.T. Bed, 4th Block Koramangala", specialty: "Family Dentistry, Dental Implants & Crowns", address: "80, 1st Main, 1st Cross Rd, S.T. Bed, 4th Block, Koramangala, Bengaluru, Karnataka 560047" },
+      { id: 19, name: "Shradhaa Dental Care", phone: "09945746302", area: "Koramangala 8th Block", specialty: "Restorative, Preventive & Gentle Family Dental Care", address: "727, opposite Shiva Theatre, Koramangala 8th Block, Koramangala, Bengaluru, Karnataka 560095" },
+      { id: 20, name: "Dr. Suprith Dental Clinic", phone: "08073097826", area: "5th Block Koramangala", specialty: "Modern Dental Care, Fillings & Root Canal Treatments", address: "266, 17th F Main Rd, KHB Colony, 5th Block, Koramangala, Bengaluru, Karnataka 560095" },
+      { id: 21, name: "Cosmodent 32 Dental Care", phone: "08041655051", area: "6th Block Koramangala (100 Ft Rd)", specialty: "Cosmetic & Multi-Specialty Dental Care near Sony World", address: "1st Floor, 649, 100 Feet Rd, near Sony World Signal, 6th Block, Koramangala, Bengaluru, Karnataka 560095" },
+      { id: 22, name: "Jyothi Multispeciality Dental Clinic", phone: "09110853347", area: "1st Block Koramangala", specialty: "Multi-Speciality Dental & Family Healthcare", address: "#182/1, 5th Cross Road, Venkatapura Main Rd, 1st Block Koramangala, Bengaluru, Karnataka 560034" },
+      { id: 23, name: "Kaveri Dental Clinic", phone: "09886763154", area: "Koramangala 2nd Block", specialty: "General, Preventive & Restorative Dentistry", address: "3rd Cross Rd, off Hosur Rd, Koramangala 2nd Block, Koramangala, Bengaluru, Karnataka 560068" },
+      { id: 24, name: "West Mead Dental & Skin Clinic", phone: "06361972683", area: "HSR Layout 5th Sector / Koramangala", specialty: "Integrated Dental & Aesthetic Skin Care", address: "#141, 2nd Floor, 150 Outer Ring Road, 5th Sector, HSR Layout, Teacher's Colony, Koramangala, Bengaluru, Karnataka 560102" }
+    ];
+
+    let activeClinic = CLINICS[0];
+
+    function formatWaNumber(raw) {
+      const digits = raw.replace(/\D/g, '');
+      return digits.startsWith('0') ? '91' + digits.slice(1) : (digits.startsWith('91') ? digits : '91' + digits);
+    }
+
+    function renderClinic(clinicId) {
+      const found = CLINICS.find(c => c.id === Number(clinicId)) || CLINICS[0];
+      activeClinic = found;
+
+      const initials = found.name.split(' ').slice(0, 2).map(w => w[0]).join('').toUpperCase();
+      const telHref = `tel:+${formatWaNumber(found.phone)}`;
+      const mapQuery = encodeURIComponent(`${found.name}, ${found.address}`);
+
+      document.getElementById('pageTitle').textContent = `${found.name} | Direct Appointment Portal`;
+      document.getElementById('brandBadge').textContent = initials;
+      document.getElementById('navClinicName').textContent = found.name;
+      document.getElementById('navArea').textContent = found.area;
+      document.getElementById('navCallBtn').href = telHref;
+
+      document.getElementById('heroBadgeArea').textContent = found.area;
+      document.getElementById('heroHeadline').innerHTML = `Gentle, Precision Dental Care in <span class="text-teal-700">${found.area}</span>.`;
+      document.getElementById('heroSubtext').innerHTML = `Welcome to <strong class="text-slate-900">${found.name}</strong> — offering ${found.specialty.toLowerCase()} with direct WhatsApp slot booking and zero middleman fees.`;
+      document.getElementById('bannerTag').textContent = found.area;
+      document.getElementById('bannerPhone').textContent = found.phone;
+
+      document.getElementById('cardClinicTitle').textContent = found.name;
+      document.getElementById('cardSpecialty').textContent = found.specialty;
+      document.getElementById('cardAddressShort').textContent = found.address;
+      document.getElementById('formPhoneLabel').textContent = found.phone;
+
+      document.getElementById('locHeading').textContent = found.area;
+      document.getElementById('fullAddressText').textContent = found.address;
+      document.getElementById('locPhoneLink').textContent = found.phone;
+      document.getElementById('locPhoneLink').href = telHref;
+      document.getElementById('locCallBtn').href = telHref;
+      document.getElementById('mobileCallBtn').href = telHref;
+      document.getElementById('gmapsExternalBtn').href = `https://www.google.com/maps/search/?api=1&query=${mapQuery}`;
+      document.getElementById('gmapsIframe').src = `https://maps.google.com/maps?q=${mapQuery}&z=15&output=embed`;
+      document.getElementById('footerClinicName').textContent = `${found.name} • ${found.area}, Bengaluru`;
+    }
+
+    function switchClinic(id) {
+      const url = new URL(window.location);
+      url.searchParams.set('c', id);
+      window.history.replaceState({}, '', url);
+      renderClinic(id);
+    }
+
+    // Populate switcher & read ?c= parameter
+    const switcher = document.getElementById('clinicSwitcher');
+    CLINICS.forEach(c => {
+      const opt = document.createElement('option');
+      opt.value = c.id;
+      opt.textContent = `#${c.id} — ${c.name}`;
+      switcher.appendChild(opt);
+    });
+
+    const params = new URLSearchParams(window.location.search);
+    const initialId = Number(params.get('c')) || 1;
+    switcher.value = initialId;
+    if (params.get('client') === '1') {
+      switcher.style.display = 'none';
+    }
+    renderClinic(initialId);
+
+    // Default date = tomorrow
+    const dateInput = document.getElementById('visitDate');
+    const tomorrow = new Date();
+    tomorrow.setDate(tomorrow.getDate() + 1);
+    dateInput.value = tomorrow.toISOString().split('T')[0];
+
+    function selectTreatment(treatmentName) {
+      document.getElementById('treatmentType').value = treatmentName;
+      document.getElementById('book-appointment').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    document.getElementById('bookingForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const name = document.getElementById('patientName').value.trim();
+      const phone = document.getElementById('patientPhone').value.trim();
+      const date = document.getElementById('visitDate').value;
+      const treatment = document.getElementById('treatmentType').value;
+      const slot = document.querySelector('input[name="timeSlot"]:checked').value;
+
+      const message =
+`*NEW DIRECT APPOINTMENT REQUEST*
+*Clinic:* ${activeClinic.name} (${activeClinic.area})
+---------------------------
+*Patient Name:* ${name}
+*Mobile:* ${phone}
+*Preferred Date:* ${date}
+*Time Slot:* ${slot}
+*Treatment:* ${treatment}
+---------------------------
+_Booked via Direct Clinic Portal (Zero Commission)_`;
+
+      const waDigits = formatWaNumber(activeClinic.phone);
+      const waUrl = `https://wa.me/${waDigits}?text=${encodeURIComponent(message)}`;
+
+      document.getElementById('modalClinicTarget').textContent = `${activeClinic.name} (${activeClinic.phone})`;
+      document.getElementById('slipPreviewText').textContent = message;
+      document.getElementById('openWhatsappBtn').href = waUrl;
+      document.getElementById('slipModal').classList.remove('hidden');
+    });
+
+    function closeModal() {
+      document.getElementById('slipModal').classList.add('hidden');
+    }
+  </script>
+</body>
+</html>
